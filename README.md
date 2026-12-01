@@ -6,8 +6,8 @@
 - git remote add origin main
 - git push -u origin main
 - git pull
-- git status
+- git status  # shows the status of commits
 - git rebase
-- git revert
-- git clone
+- git revert # gets back to previous commit without deleting the commits
+- git clone  # clones the others repositories, that we can use in our local systems
   

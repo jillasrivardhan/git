@@ -11,3 +11,10 @@
 - git revert # gets back to previous commit without deleting the commits
 - git clone  # clones the others repositories, that we can use in our local systems
   
+## 👨‍💻 Author
+
+**Sri Vardhan**
+
+### 💡 Connect & Explore
+
+If you like this project, don't forget to ⭐ **star the repository** and check out my other Python and Data Science projects on GitHub!
